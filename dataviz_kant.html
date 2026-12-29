@@ -1068,6 +1068,7 @@ its structure and examining how its different parts are organized.
  </div>
 
 <div class="image-grid">
+     <div class="image-card">
         <img src="images/dataviz_kant_04.jpg" alt="Renaissance visualization detail">
       </div>
       <div class="image-card">
@@ -1276,10 +1277,12 @@ function toggleMenu() {
 
   const menu =
     document.getElementById("sideMenu");
+
   const toggle =
     document.querySelector(".menu-toggle");
 
   menu.classList.toggle("active");
+
   toggle.classList.toggle("active");
 
 }
@@ -1287,9 +1290,11 @@ function toggleMenu() {
 
 function closeMenu() {
 
-  const menu =document.getElementById("sideMenu");
+  const menu =
+    document.getElementById("sideMenu");
 
-  const toggle = document.querySelector(".menu-toggle");
+  const toggle =
+    document.querySelector(".menu-toggle");
 
   menu.classList.remove("active");
 
